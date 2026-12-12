@@ -2,7 +2,7 @@
 
 [![make.fun · u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
 
-Shortest Python solver for the Longest Strictly Increasing Subsequence length. Reads T test cases from stdin (per case: N, then N integers) and prints one LIS length per case. 168 bytes: patience sorting with bisect_left and slice assignment.
+Shortest Python solver for the Longest Strictly Increasing Subsequence length. Reads T test cases from /input/<id>.in (per case: N, then N integers) and writes one LIS length per case to /output/<id>.out. 263 bytes: patience sorting with bisect_left and slice assignment. (Revision: the first entry read stdin, but this bounty closes stdin and grades file I/O — fixed and re-entered.)
 
 ## How it works
 
